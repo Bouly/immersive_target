@@ -1,0 +1,52 @@
+{
+    "doors": [
+        {
+            "bone": "handle_dside_f",
+            "name": "Conducteur",
+            "doorIndex": 0,
+            "offset": { "x": 0, "y": 0, "z": 0 },
+            "action": "toggleDoor"
+        },
+        {
+            "bone": "handle_pside_f",
+            "name": "Passager",
+            "doorIndex": 1,
+            "offset": { "x": 0, "y": 0, "z": 0 },
+            "action": "toggleDoor"
+        },
+        {
+            "bone": "handle_dside_r",
+            "name": "Arriere G",
+            "doorIndex": 2,
+            "offset": { "x": 0, "y": 0, "z": 0 },
+            "action": "toggleDoor"
+        },
+        {
+            "bone": "handle_pside_r",
+            "name": "Arriere D",
+            "doorIndex": 3,
+            "offset": { "x": 0, "y": 0, "z": 0 },
+            "action": "toggleDoor"
+        },
+        {
+            "bone": "bonnet",
+            "name": "Capot",
+            "doorIndex": 4,
+            "offset": { "x": 0, "y": 0.8, "z": -0.15 },
+            "isHood": true,
+            "action": "toggleDoor"
+        },
+        {
+            "bone": "boot",
+            "name": "Coffre",
+            "doorIndex": 5,
+            "offset": { "x": 0, "y": -0.3, "z": 0 },
+            "isTrunk": true,
+            "action": "toggleDoor"
+        }
+    ],
+    "dynamicMovement": {
+        "heightOffset": 0.8,
+        "depthOffset": 0.3
+    }
+}

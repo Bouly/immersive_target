@@ -1,0 +1,134 @@
+[
+    {
+        "position": {
+            "y": -1056.7392578125,
+            "x": 10.79302024841308,
+            "z": 38.15176010131836
+        },
+        "id": 1,
+        "type": "world",
+        "createdAt": "2025-12-03 17:10:49",
+        "name": "Custom Point",
+        "offset": {
+            "y": 0.0,
+            "x": 0.0,
+            "z": 0.0
+        },
+        "createdBy": "Ahmed"
+    },
+    {
+        "position": {
+            "y": -1056.40869140625,
+            "x": 9.72866630554199,
+            "z": 38.15176010131836
+        },
+        "id": 2,
+        "type": "world",
+        "createdAt": "2025-12-03 17:16:15",
+        "name": "Custom Point",
+        "offset": {
+            "y": 0.0,
+            "x": 0.0,
+            "z": 0.0
+        },
+        "createdBy": "Ahmed"
+    },
+    {
+        "id": 3,
+        "model": -1450650718,
+        "entityType": "Vehicle",
+        "offset": {
+            "y": 0.0,
+            "x": 0.0,
+            "z": 0.0
+        },
+        "bone": "window_lr",
+        "type": "entity",
+        "createdAt": "2025-12-03 18:07:46",
+        "createdBy": "Ahmed",
+        "applyToAll": true,
+        "name": "Custom Point"
+    },
+    {
+        "id": 4,
+        "model": -1450650718,
+        "entityType": "Vehicle",
+        "offset": {
+            "y": 0.0,
+            "x": 0.0,
+            "z": 7.450580707946131e-10
+        },
+        "bone": "window_lr",
+        "type": "entity",
+        "createdAt": "2025-12-03 18:08:49",
+        "createdBy": "Ahmed",
+        "applyToAll": true,
+        "name": "Custom Point"
+    },
+    {
+        "id": 5,
+        "model": -1450650718,
+        "entityType": "Vehicle",
+        "offset": {
+            "y": 0.0,
+            "x": 0.0,
+            "z": 0.0
+        },
+        "bone": "window_lr",
+        "type": "entity",
+        "createdAt": "2025-12-03 18:09:58",
+        "createdBy": "Ahmed",
+        "applyToAll": true,
+        "name": "Custom Point"
+    },
+    {
+        "id": 6,
+        "model": 80636076,
+        "entityType": "Vehicle",
+        "offset": {
+            "y": 0.0,
+            "x": 0.0,
+            "z": 0.0
+        },
+        "bone": "window_lr",
+        "type": "entity",
+        "createdAt": "2025-12-03 18:19:28",
+        "createdBy": "Ahmed",
+        "applyToAll": true,
+        "name": "Custom Point"
+    },
+    {
+        "position": {
+            "y": -855.088134765625,
+            "x": 200.92239379882813,
+            "z": 31.05454444885254
+        },
+        "name": "Custom Point",
+        "type": "world",
+        "createdAt": "2025-12-04 11:08:40",
+        "createdBy": "Ahmed",
+        "offset": {
+            "y": 0.0,
+            "x": 0.0,
+            "z": 0.0
+        },
+        "id": 7
+    },
+    {
+        "position": {
+            "y": -855.6238403320313,
+            "x": 200.72731018066407,
+            "z": 31.03964614868164
+        },
+        "name": "Custom Point",
+        "type": "world",
+        "createdAt": "2025-12-04 14:20:52",
+        "createdBy": "Ahmed",
+        "offset": {
+            "y": 0.0,
+            "x": 0.0,
+            "z": 0.0
+        },
+        "id": 8
+    }
+]

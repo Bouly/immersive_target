@@ -1,0 +1,148 @@
+{
+    "overrides": {
+        "1039032026": {
+            "dynamicMovement": {
+                "depthOffset": 0.3,
+                "heightOffset": 0.8
+            },
+            "doors": [
+                {
+                    "isTrunk": true,
+                    "offset": {
+                        "x": 0.0,
+                        "z": -0.65000009536743,
+                        "y": -1.24999988079071
+                    },
+                    "bone": "boot",
+                    "name": "Coffre",
+                    "doorIndex": 5,
+                    "action": "toggleDoor"
+                }
+            ]
+        },
+        "-227741703": {
+            "dynamicMovement": {
+                "depthOffset": 0.3,
+                "heightOffset": 0.8
+            },
+            "doors": [
+                {
+                    "offset": {
+                        "x": 0.0,
+                        "z": 0.0,
+                        "y": -6.705522359595761e-9
+                    },
+                    "bone": "handle_pside_f",
+                    "doorIndex": 1,
+                    "name": "Passager",
+                    "action": "toggleDoor"
+                },
+                {
+                    "isTrunk": true,
+                    "offset": {
+                        "x": -0.05000000819563,
+                        "z": -0.55000007152557,
+                        "y": -1.44999969005584
+                    },
+                    "bone": "boot",
+                    "name": "Coffre",
+                    "doorIndex": 5,
+                    "action": "toggleDoor"
+                },
+                {
+                    "isHood": true,
+                    "offset": {
+                        "x": 0.0,
+                        "z": -0.35000002384185,
+                        "y": 1.69999933242797
+                    },
+                    "bone": "bonnet",
+                    "doorIndex": 4,
+                    "name": "Capot",
+                    "action": "toggleDoor"
+                }
+            ]
+        },
+        "-2124201592": {
+            "dynamicMovement": {
+                "depthOffset": 0.3,
+                "heightOffset": 0.8
+            },
+            "doors": [
+                {
+                    "isTrunk": true,
+                    "offset": {
+                        "x": 0.0,
+                        "z": -0.22000002861022,
+                        "y": -1.06999933719635
+                    },
+                    "bone": "boot",
+                    "doorIndex": 5,
+                    "name": "Coffre",
+                    "action": "toggleDoor"
+                }
+            ]
+        },
+        "2136773105": {
+            "dynamicMovement": {
+                "depthOffset": 0.3,
+                "heightOffset": 0.8
+            },
+            "doors": [
+                {
+                    "isTrunk": true,
+                    "offset": {
+                        "x": -0.05000000074505,
+                        "z": -0.85000014305114,
+                        "y": -0.65000009536743
+                    },
+                    "name": "Coffre",
+                    "bone": "boot",
+                    "doorIndex": 5,
+                    "action": "toggleDoor"
+                }
+            ]
+        },
+        "80636076": {
+            "dynamicMovement": {
+                "depthOffset": 0.3,
+                "heightOffset": 0.8
+            },
+            "doors": [
+                {
+                    "isTrunk": true,
+                    "offset": {
+                        "x": 0.0,
+                        "z": -0.25,
+                        "y": -0.6000000834465
+                    },
+                    "bone": "boot",
+                    "name": "Coffre",
+                    "doorIndex": 5,
+                    "action": "toggleDoor"
+                }
+            ]
+        },
+        "-1450650718": {
+            "dynamicMovement": {
+                "depthOffset": 0.3,
+                "heightOffset": 0.8
+            },
+            "doors": [
+                {
+                    "isTrunk": true,
+                    "offset": {
+                        "x": 0.0,
+                        "z": -0.45000004768371,
+                        "y": -1.29999983310699
+                    },
+                    "bone": "boot",
+                    "name": "Coffre",
+                    "doorIndex": 5,
+                    "action": "toggleDoor"
+                }
+            ]
+        }
+    },
+    "description": "Overrides par modele de vehicule. Chaque entree remplace la config generique pour ce modele specifique."
+}
